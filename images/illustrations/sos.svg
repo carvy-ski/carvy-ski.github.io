@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Démonstration dessinée (pas une capture) : la position partagée avec le groupe, le 112. -->
+  <rect width="480" height="360" rx="24" fill="#f9e3e3"/>
+  <path fill="#e8c4c4" d="M0 290 L120 140 L190 210 L300 70 L410 200 L480 160 L480 336 Q480 360 456 360 L24 360 Q0 360 0 336Z"/>
+  <path fill="#ffffff" d="M300 70 L270 108 L286 102 L298 114 L312 102 L330 108Z"/>
+  <path fill="#ffffff" d="M120 140 L100 168 L114 163 L122 172 L132 163 L146 166Z"/>
+  <path fill="#fbf3f3" d="M0 312 C140 290 300 300 480 306 L480 336 Q480 360 456 360 L24 360 Q0 360 0 336Z"/>
+  <!-- La position, qui appelle à l'aide. -->
+  <g fill="#d32f2f">
+    <circle cx="250" cy="214" r="64" opacity="0.1"/>
+    <circle cx="250" cy="214" r="40" opacity="0.18"/>
+    <path d="M250 232 C250 232 272 210 272 192 A22 22 0 0 0 228 192 C228 210 250 232 250 232Z"/>
+  </g>
+  <circle cx="250" cy="192" r="8" fill="#ffffff"/>
+  <!-- Les groupes prévenus. -->
+  <g>
+    <rect x="24" y="24" width="246" height="58" rx="16" fill="#ffffff"/>
+    <circle cx="54" cy="53" r="16" fill="#d32f2f"/>
+    <text x="54" y="58" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">SOS</text>
+    <text x="80" y="49" font-size="15" font-weight="700" fill="#0b1f33">Tes groupes sont prévenus</text>
+    <text x="80" y="69" font-size="13" font-weight="500" fill="#5b6b7a">Ils voient ta position</text>
+  </g>
+  <!-- Le 112. -->
+  <g>
+    <rect x="280" y="272" width="176" height="48" rx="24" fill="#d32f2f"/>
+    <path transform="translate(-36 0)" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" d="M340 285 h5 l2.5 6 -3 2 a13 13 0 0 0 7 7 l2 -3 6 2.5 v5 a2.5 2.5 0 0 1 -2.5 2.5 A19 19 0 0 1 337.5 287.5 A2.5 2.5 0 0 1 340 285z"/>
+    <text x="332" y="302" font-size="17" font-weight="700" fill="#ffffff">Appeler le 112</text>
+  </g>
+</svg>

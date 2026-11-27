@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Démonstration dessinée (pas une capture), personnes fictives : la bande sur la carte et la discussion. -->
+  <rect width="480" height="360" rx="24" fill="#eaf2fb"/>
+  <path fill="#c9dcef" d="M0 280 L110 130 L180 200 L290 60 L400 190 L480 140 L480 336 Q480 360 456 360 L24 360 Q0 360 0 336Z"/>
+  <path fill="#ffffff" d="M290 60 L260 98 L276 92 L288 104 L302 92 L320 98Z"/>
+  <path fill="#ffffff" d="M110 130 L90 158 L104 153 L112 162 L122 153 L136 156Z"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path stroke="#1976d2" d="M284 90 C250 160 290 230 240 330"/>
+    <path stroke="#e53935" d="M298 92 C350 150 330 240 390 320"/>
+    <path stroke="#2e9e41" d="M276 96 C210 150 170 220 110 320"/>
+  </g>
+  <!-- Les amis sur la carte. -->
+  <g font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff">
+    <circle cx="262" cy="200" r="22" fill="#1565c0" stroke="#ffffff" stroke-width="4"/><text x="262" y="205">LÉ</text>
+    <circle cx="352" cy="232" r="22" fill="#2e9e41" stroke="#ffffff" stroke-width="4"/><text x="352" y="237">TO</text>
+    <circle cx="170" cy="250" r="22" fill="#7b4fd0" stroke="#ffffff" stroke-width="4"/><text x="170" y="255">MA</text>
+  </g>
+  <!-- La discussion. -->
+  <g>
+    <path fill="#ffffff" d="M24 28 H230 A14 14 0 0 1 244 42 V74 A14 14 0 0 1 230 88 H60 L40 104 V88 H38 A14 14 0 0 1 24 74 V42 A14 14 0 0 1 38 28Z"/>
+    <text x="42" y="54" font-size="13" font-weight="700" fill="#1565c0">Léa</text>
+    <text x="42" y="76" font-size="15" font-weight="500" fill="#0b1f33">On mange au resto du haut ?</text>
+  </g>
+  <g>
+    <path fill="#1565c0" d="M266 104 H442 A14 14 0 0 1 456 118 V150 A14 14 0 0 1 442 164 H440 V180 L420 164 H280 A14 14 0 0 1 266 150 V118 A14 14 0 0 1 280 104Z"/>
+    <text x="284" y="130" font-size="13" font-weight="700" fill="#cfe3fb">Tom</text>
+    <text x="284" y="152" font-size="15" font-weight="500" fill="#ffffff">J'arrive par la rouge</text>
+  </g>
+</svg>

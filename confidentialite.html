@@ -16,7 +16,7 @@
   </nav>
 
   <h1>Politique de confidentialité</h1>
-  <p class="updated">Dernière mise à jour : 17 novembre 2026</p>
+  <p class="updated">Dernière mise à jour : 27 novembre 2026</p>
 
   <p class="note">En bref : vos journées de ski, et leurs traces complètes, restent sur votre téléphone. Le compte est facultatif : il ne sert qu'à Réseau (amis, groupes, discussion). Ce que vous partagez avec vos groupes, vous le choisissez groupe par groupe. Carvy n'a ni publicité, ni mesure d'audience, et ne vend aucune donnée, ni votre position.</p>
 
@@ -48,10 +48,17 @@
   </div>
 
   <div class="item">
+    <h3>Le nom de la station dont vous regardez la photo</h3>
+    <p><span class="label">Où :</span> pour une station dont la photo n'est pas déjà dans l'application, votre téléphone demande directement une photo de cette station à Wikimedia Commons, la photothèque libre de la Wikimedia Foundation. Il envoie le nom et les coordonnées de la station, jamais votre position. Wikimedia reçoit aussi l'adresse IP de votre téléphone, et peut donc savoir quelle station vous consultez. La photo trouvée et ses crédits sont ensuite gardés sur votre téléphone.</p>
+    <p><span class="label">Pourquoi :</span> illustrer la page Station, en citant l'auteur et la licence de la photo.</p>
+    <p><span class="label">Combien de temps :</span> sur votre téléphone, jusqu'à ce que le système libère de la place ou que vous supprimiez l'application. Chez Wikimedia, selon <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr">sa politique de confidentialité</a>.</p>
+  </div>
+
+  <div class="item">
     <h3>L'adresse IP de votre téléphone</h3>
-    <p><span class="label">Où :</span> dans les journaux techniques de Supabase (serveur et fichiers publics de Carvy) et de Mapbox. Pour afficher la carte, votre téléphone demande à Mapbox les images de la zone affichée.</p>
+    <p><span class="label">Où :</span> dans les journaux techniques de Supabase (serveur et fichiers publics de Carvy), de Mapbox et, si votre téléphone y cherche une photo de station, de Wikimedia. Pour afficher la carte, votre téléphone demande à Mapbox les images de la zone affichée.</p>
     <p><span class="label">Pourquoi :</span> faire fonctionner ces échanges et les protéger.</p>
-    <p><span class="label">Combien de temps :</span> 1 jour chez Supabase, 30 jours chez Mapbox.</p>
+    <p><span class="label">Combien de temps :</span> 1 jour chez Supabase, 30 jours chez Mapbox, et selon la politique de Wikimedia chez Wikimedia.</p>
   </div>
 
   <div class="item">
@@ -146,7 +153,21 @@
     <h3>Votre position pendant une journée, seulement si vous la partagez</h3>
     <p><span class="label">Où :</span> le serveur de Carvy, vue par les seuls membres des groupes où vous avez allumé ce partage. Il est coupé au départ.</p>
     <p><span class="label">Pourquoi :</span> que vos amis vous retrouvent sur les pistes.</p>
-    <p><span class="label">Combien de temps :</span> seule la dernière position est gardée, au plus toutes les 30 secondes. Elle est effacée à la fin de la journée, à la pause du partage, et au plus tard 30 minutes après le dernier envoi.</p>
+    <p><span class="label">Combien de temps :</span> seule la dernière position est gardée, au plus toutes les 30 secondes. Vos groupes la voient tant qu'elle date de moins de 10 minutes. Elle est effacée à la fin de la journée, à la pause du partage, et au plus tard 30 minutes après le dernier envoi, sauf si vous avez accepté « dernière position » ou pendant un SOS (ci-dessous).</p>
+  </div>
+
+  <div class="item">
+    <h3>Votre dernière position, seulement si vous l'acceptez</h3>
+    <p><span class="label">Où :</span> le serveur de Carvy, vue par les seuls membres de vos groupes, jamais par les personnes que vous bloquez. Le réglage « Si je me perds, mes groupes voient ma dernière position » est éteint au départ, dans Compte.</p>
+    <p><span class="label">Pourquoi :</span> qu'on puisse vous retrouver si vous ne répondez plus.</p>
+    <p><span class="label">Combien de temps :</span> 12 heures au plus après le dernier envoi, puis elle est effacée du serveur.</p>
+  </div>
+
+  <div class="item">
+    <h3>Le SOS</h3>
+    <p><span class="label">Où :</span> le serveur de Carvy. Une alerte SOS contient son heure de début et de fin et votre position. Pendant l'alerte, votre position est vue par les membres de tous vos groupes, même si vous ne la partagez pas, jamais par les personnes que vous bloquez. Un message SOS, puis « va bien », est écrit dans chacun de vos groupes. Les numéros du SMS de secours restent sur votre téléphone : ils ne sont jamais envoyés à Carvy.</p>
+    <p><span class="label">Pourquoi :</span> prévenir vos proches quand vous demandez de l'aide. Carvy ne remplace pas les secours : en cas d'urgence, appelez le 112. Carvy n'appelle jamais et n'envoie jamais de SMS à votre place : c'est vous qui confirmez.</p>
+    <p><span class="label">Combien de temps :</span> l'alerte se ferme avec « Je vais bien », ou seule au bout de 24 heures. Les alertes sont gardées 30 jours, pour éviter les abus (5 par jour au plus). Les messages SOS suivent les règles des messages.</p>
   </div>
 
   <div class="item">
@@ -177,6 +198,14 @@
     <p><span class="label">Combien de temps :</span> un an.</p>
   </div>
 
+  <div class="item">
+    <h3>Les signalements de pistes (verglas, manque de neige, affluence, fermeture)</h3>
+    <p><span class="label">Où :</span> le serveur de Carvy. Un signalement contient son type et un endroit du domaine, arrondi à une dizaine de mètres. Les autres skieurs voient le type, l'endroit, le nombre de skieurs qui l'ont signalé ou confirmé, et une ancienneté approximative (« il y a moins d'une heure ») : jamais qui l'a fait, ni l'heure exacte.</p>
+    <p><span class="label">Pourquoi :</span> prévenir les autres skieurs de la station. Votre compte est gardé avec le signalement, et avec vos réponses « Toujours là ? », pour éviter les doublons et les abus. Pour la modération, Carvy compte aussi, par compte et sans lieu ni heure, le nombre de signalements faits et de « Non » reçus.</p>
+    <p><span class="label">Combien de temps :</span> un signalement, son auteur et ses réponses s'effacent au plus 3 heures après la dernière confirmation, et tous à minuit. Le compteur de modération repart de zéro chaque semaine.</p>
+    <p><span class="label">Les alertes :</span> elles sont calculées sur votre téléphone, qui compare votre position à la liste des signalements de la station. Votre position n'est pas envoyée pour cela. Les alertes se coupent dans Compte.</p>
+  </div>
+
   <h2>3. Ce que Carvy ne fait pas</h2>
   <ul>
     <li>Pas de publicité, pas de mesure d'audience. Le compte est facultatif.</li>
@@ -190,7 +219,7 @@
 
   <h2>4. Sur quelles bases</h2>
   <ul>
-    <li><strong>Le service que vous utilisez</strong> (article 6, paragraphe 1, point b du RGPD) : la météo d'une station, l'affichage des cartes, et, si vous créez un compte, le compte, les amis, les groupes, la discussion, la position partagée et le classement.</li>
+    <li><strong>Le service que vous utilisez</strong> (article 6, paragraphe 1, point b du RGPD) : la météo d'une station, sa photo, l'affichage des cartes, et, si vous créez un compte, le compte, les amis, les groupes, la discussion, la position partagée et le classement.</li>
     <li><strong>L'intérêt légitime</strong> (point f) : les journaux techniques, pour faire fonctionner et protéger les échanges, les réponses à vos messages, la modération et la sécurité.</li>
     <li><strong>Votre consentement</strong> (point a) : les statistiques d'usage pour Mapbox, les points anonymes de Station et les notifications. Vous pouvez le retirer à tout moment, sans conséquence sur le reste de l'application.</li>
   </ul>
@@ -203,6 +232,7 @@
   <ul>
     <li><strong>Google</strong> (Google LLC, États-Unis) : la messagerie Gmail de Carvy envoie les codes de connexion et reçoit les signalements. Ses transferts reposent sur le Data Privacy Framework, auquel Google est certifié, et sur les clauses contractuelles types.</li>
     <li><strong>Apple</strong> (Apple Inc., États-Unis) : son service de notifications achemine les notifications vers votre iPhone, si vous les acceptez.</li>
+    <li><strong>La Wikimedia Foundation</strong> (Wikimedia Foundation, Inc., États-Unis) gère Wikimedia Commons, où votre téléphone cherche les photos de stations. Elle agit comme responsable de traitement indépendant, selon <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/fr">sa politique de confidentialité</a>.</li>
     <li><strong>Les membres de vos groupes et vos amis</strong> voient ce que vous choisissez de leur montrer : votre pseudo, vos messages, vos photos et vidéos, votre position et le résumé de vos journées si vous les partagez.</li>
   </ul>
   <p>Ces partenaires sont tenus, par le RGPD et par leurs engagements, de protéger vos données au moins autant que ce que décrit cette page.</p>
@@ -221,6 +251,7 @@
   <p>Carvy peut être utilisée sans compte et sans limite d'âge. À la création d'un compte, Carvy demande « As-tu 15 ans ou plus ? ». Si la réponse est non :</p>
   <ul>
     <li>les points de Station et les statistiques pour Mapbox ne peuvent pas être activés ;</li>
+    <li>les signalements de pistes ne peuvent pas être faits, mais leurs alertes sont reçues ;</li>
     <li>le pseudo n'est pas trouvable par recherche ;</li>
     <li>Carvy rappelle de demander l'avis d'un parent avant d'utiliser Réseau.</li>
   </ul>

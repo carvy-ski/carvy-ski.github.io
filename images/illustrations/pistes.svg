@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Démonstration dessinée (pas une capture) : un plan des pistes, un chemin à ton niveau. -->
+  <rect width="480" height="360" rx="24" fill="#eaf2fb"/>
+  <path fill="#c9dcef" d="M0 300 L90 170 L150 220 L250 70 L350 210 L410 150 L480 230 L480 336 Q480 360 456 360 L24 360 Q0 360 0 336Z"/>
+  <path fill="#ffffff" d="M250 70 L218 118 L234 112 L248 124 L262 112 L282 118Z"/>
+  <path fill="#ffffff" d="M90 170 L72 196 L84 192 L92 200 L100 192 L112 200Z"/>
+  <path fill="#ffffff" d="M410 150 L394 172 L404 168 L412 176 L420 168 L430 172Z"/>
+  <!-- Les pistes. -->
+  <g fill="none" stroke-width="6" stroke-linecap="round">
+    <path stroke="#2e9e41" d="M240 100 C200 150 170 190 120 300"/>
+    <path stroke="#1976d2" d="M256 104 C290 160 250 220 300 320"/>
+    <path stroke="#e53935" d="M264 110 C330 150 350 230 380 300"/>
+    <path stroke="#1a1a1a" d="M246 112 C230 170 210 230 210 330"/>
+  </g>
+  <!-- Une remontée. -->
+  <g stroke="#0b1f33" stroke-width="3" stroke-linecap="round">
+    <path d="M170 318 L252 96"/>
+  </g>
+  <g fill="#0b1f33"><circle cx="170" cy="318" r="6"/><circle cx="252" cy="96" r="6"/></g>
+  <!-- Le chemin proposé, en pointillés, jusqu'au repère. -->
+  <path fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" d="M170 318 L252 96 C290 160 250 220 300 320"/>
+  <path fill="none" stroke="#1565c0" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 11" d="M170 318 L252 96 C290 160 250 220 300 320"/>
+  <path fill="#1565c0" d="M300 322 C300 322 316 306 316 294 A16 16 0 0 0 284 294 C284 306 300 322 300 322Z"/>
+  <circle cx="300" cy="294" r="6" fill="#ffffff"/>
+  <!-- Les étiquettes. -->
+  <g>
+    <rect x="24" y="24" width="168" height="40" rx="20" fill="#ffffff"/>
+    <circle cx="48" cy="44" r="8" fill="#1976d2"/>
+    <text x="64" y="50" font-size="16" font-weight="600" fill="#0b1f33">Jusqu'à la bleue</text>
+  </g>
+  <g>
+    <rect x="324" y="252" width="128" height="40" rx="20" fill="#1565c0"/>
+    <text x="388" y="278" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Y aller</text>
+  </g>
+</svg>

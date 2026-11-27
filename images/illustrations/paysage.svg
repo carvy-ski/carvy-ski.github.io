@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" preserveAspectRatio="xMidYMax slice">
+  <!-- Le paysage du bas des bandeaux : trois chaînes de montagnes, des pistes, un télésiège, des sapins.
+       La pente du premier plan a la couleur de la section suivante (#F3F6F9). -->
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="140" cy="30" r="1.6"/><circle cx="310" cy="58" r="1.2"/><circle cx="520" cy="22" r="1.4"/>
+    <circle cx="760" cy="44" r="1.2"/><circle cx="930" cy="18" r="1.6"/><circle cx="1120" cy="50" r="1.2"/>
+    <circle cx="1310" cy="26" r="1.4"/><circle cx="640" cy="64" r="1"/><circle cx="40" cy="70" r="1"/>
+  </g>
+  <path fill="#24486f" opacity="0.6" d="M0 200 L120 120 L200 160 L330 60 L450 150 L560 90 L700 170 L820 70 L950 150 L1080 80 L1200 160 L1330 100 L1440 150 L1440 260 L0 260Z"/>
+  <g fill="#dfeaf6" opacity="0.5">
+    <path d="M330 60 L300 83 L314 80 L326 88 L338 79 L356 80Z"/>
+    <path d="M820 70 L792 94 L806 90 L816 98 L830 89 L846 90Z"/>
+    <path d="M1080 80 L1056 99 L1068 96 L1078 103 L1090 96 L1104 98Z"/>
+  </g>
+  <path fill="#2f5d8c" d="M0 230 L160 150 L260 190 L420 95 L560 200 L700 120 L860 210 L1000 110 L1150 190 L1290 130 L1440 200 L1440 260 L0 260Z"/>
+  <g fill="#eaf2fb">
+    <path d="M160 150 L136 162 L148 160 L158 166 L170 159 L186 160Z"/>
+    <path d="M420 95 L392 112 L404 108 L414 116 L426 108 L446 114.5Z"/>
+    <path d="M700 120 L675 134 L688 131 L698 139 L710 131 L728 136Z"/>
+    <path d="M1000 110 L972 130 L985 126 L996 134 L1010 126 L1030 126Z"/>
+    <path d="M1290 130 L1262 142 L1275 140 L1286 146 L1298 140 L1318 143Z"/>
+  </g>
+  <!-- Les pistes, aux couleurs de l'appli. -->
+  <g fill="none" stroke-width="3" stroke-linecap="round" opacity="0.95">
+    <path stroke="#2e9e41" d="M412 116 C392 140 372 160 330 190"/>
+    <path stroke="#1976d2" d="M424 112 C446 140 430 170 470 205"/>
+    <path stroke="#e53935" d="M1004 128 C1020 150 1000 170 1030 200"/>
+    <path stroke="#1a1a1a" d="M996 132 C980 150 960 170 950 205"/>
+    <path stroke="#1976d2" d="M706 136 C720 160 700 180 730 205"/>
+  </g>
+  <!-- Le télésiège. -->
+  <g stroke="#0b1f33" stroke-width="2" fill="none">
+    <path d="M540 214 L688 132"/>
+    <path d="M580 192 V214 M630 164 V188"/>
+  </g>
+  <g fill="#0b1f33">
+    <rect x="596" y="190" width="10" height="5" rx="1.5"/><path d="M601 183 V190" stroke="#0b1f33" stroke-width="1.5"/>
+    <rect x="650" y="160" width="10" height="5" rx="1.5"/><path d="M655 153 V160" stroke="#0b1f33" stroke-width="1.5"/>
+  </g>
+  <!-- La neige du premier plan. -->
+  <path fill="#f3f6f9" d="M0 250 C200 215 360 205 520 222 C700 240 860 205 1040 212 C1200 218 1320 236 1440 228 L1440 260 L0 260Z"/>
+  <!-- Les sapins. -->
+  <g fill="#123456">
+    <path d="M60 244 L51 244 L60 214 L69 244Z"/><path d="M84 240 L74 240 L84 206 L94 240Z"/><path d="M104 238 L97 238 L104 216 L111 238Z"/>
+    <path d="M1180 219 L1170 219 L1180 186 L1190 219Z"/><path d="M1204 221 L1196 221 L1204 194 L1212 221Z"/>
+    <path d="M1382 231 L1372 231 L1382 198 L1392 231Z"/><path d="M1404 230 L1397 230 L1404 206 L1411 230Z"/>
+  </g>
+</svg>
