@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Démonstration dessinée (pas une capture) : le plan des pistes au poignet, la journée envoyée au téléphone. -->
+  <rect width="480" height="360" rx="24" fill="#eaf2fb"/>
+  <path fill="#c9dcef" d="M0 300 L90 170 L150 220 L250 70 L350 210 L410 150 L480 230 L480 336 Q480 360 456 360 L24 360 Q0 360 0 336Z"/>
+  <path fill="#ffffff" d="M250 70 L218 118 L234 112 L248 124 L262 112 L282 118Z"/>
+  <path fill="#ffffff" d="M410 150 L394 172 L404 168 L412 176 L420 168 L430 172Z"/>
+  <!-- Le bracelet. -->
+  <rect x="176" y="18" width="88" height="324" rx="30" fill="#1f4f5c"/>
+  <!-- Le boîtier et l'écran rond. -->
+  <circle cx="220" cy="180" r="104" fill="#173a4a"/>
+  <circle cx="220" cy="180" r="90" fill="#07111c"/>
+  <!-- Les pistes, vues de la montre. -->
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path stroke="#2e9e41" d="M168 112 C190 150 200 190 186 250"/>
+    <path stroke="#1976d2" d="M226 98 C210 140 230 180 222 262"/>
+    <path stroke="#e53935" d="M262 112 C250 160 270 200 262 248"/>
+  </g>
+  <path fill="none" stroke="#cfe3fb" stroke-width="2" stroke-dasharray="6 6" d="M150 200 L280 120"/>
+  <!-- Le skieur et un ami. -->
+  <circle cx="222" cy="182" r="10" fill="#ffffff"/>
+  <circle cx="222" cy="182" r="7" fill="#2f80ed"/>
+  <circle cx="258" cy="214" r="10" fill="#2e9e41"/>
+  <text x="258" y="218" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">T</text>
+  <!-- Le bandeau de la piste. -->
+  <rect x="154" y="232" width="132" height="22" rx="11" fill="#0b1f33"/>
+  <text x="220" y="247" font-size="11" font-weight="600" fill="#ffffff" text-anchor="middle">Grande bleue · 1 380 m</text>
+  <!-- La journée, envoyée au téléphone. -->
+  <g>
+    <rect x="300" y="40" width="160" height="58" rx="16" fill="#ffffff"/>
+    <circle cx="328" cy="69" r="14" fill="#2f80ed"/>
+    <path fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="m322 69 4 4 8-8"/>
+    <text x="350" y="65" font-size="13" font-weight="700" fill="#0b1f33">Journée envoyée</text>
+    <text x="350" y="83" font-size="12" font-weight="500" fill="#5b6b7a">vers Carvy</text>
+  </g>
+</svg>
