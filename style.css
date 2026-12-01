@@ -720,3 +720,80 @@ summary {
   width: 22px;
   height: 22px;
 }
+
+/* Le guide : le sommaire, « Ça ne marche pas ? », et les pages voisines. */
+.guide-cards .card {
+  transition: border-color 0.15s;
+}
+
+.guide-cards .card:hover {
+  border-color: var(--accent);
+}
+
+.guide-more {
+  margin-top: 28px;
+  color: var(--muted);
+}
+
+.trouble {
+  margin-top: 28px;
+  padding: 22px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+}
+
+.trouble h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.trouble dt {
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+.trouble dd {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.guide-next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.guide-next a {
+  font-weight: 700;
+}
+
+.site-footer .social a {
+  font-weight: 700;
+}
+
+.eyebrow.next-block {
+  margin-top: 48px;
+}
+
+.steps b {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.night .steps b {
+  color: #ffffff;
+}
+
+.guide-link {
+  margin-top: 24px;
+  font-weight: 700;
+}
+
+.trouble > p {
+  margin: 16px 0 0;
+  color: var(--muted);
+}
